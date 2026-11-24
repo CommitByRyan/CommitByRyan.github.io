@@ -10,7 +10,7 @@
 </div>
 <div class="lp-stats">
 <div><b>06</b><span>技术笔记</span></div>
-<div><b>10</b><span>公开仓库</span></div>
+<div><b>11</b><span>公开仓库</span></div>
 <div><b>95.3<i>%</i></b><span>上下文压缩</span></div>
 <div><b>41</b><span>端到端断言</span></div>
 </div>
@@ -89,7 +89,7 @@
 <div class="lp-head">
 <div class="no">03</div>
 <h2>项目</h2>
-<p>十个公开仓库，按用途分五组。课程项目如实标注小组规模，不写成个人作品。</p>
+<p>十一个公开仓库，按用途分五组。课程项目如实标注小组规模，不写成个人作品。</p>
 </div>
 <div class="lp-cards">
 <a class="lp-card" href="#/projects.md">
@@ -101,8 +101,8 @@
 <a class="lp-card" href="#/projects.md">
 <div class="kicker">02 / Agent practice</div>
 <h3>Agent 实践</h3>
-<p>稳定原则、可复用工作流、实验与决策，以及可追溯的 Agent 使用演进。</p>
-<div class="meta">1 个仓库 · 持续更新</div>
+<p>本地优先的 Agent 执行内核，以及稳定原则、可复用工作流和可追溯的使用演进。</p>
+<div class="meta">2 个仓库 · 持续更新</div>
 </a>
 <a class="lp-card" href="#/projects.md">
 <div class="kicker">03 / Sites</div>

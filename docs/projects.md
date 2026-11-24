@@ -12,6 +12,7 @@
 | [fanqie-writer-mcp](https://github.com/CommitByRyan/fanqie-writer-mcp) | 写作工具链 | Node.js（零依赖）· MCP | 可用 |
 | [github-publish-guardrails](https://github.com/CommitByRyan/github-publish-guardrails) | 写作工具链 | Markdown 技能包 | v1.2 可用 |
 | [agent-craft](https://github.com/CommitByRyan/agent-craft) | Agent 实践 | Markdown + Mermaid | 持续更新 |
+| [Hive](https://github.com/CommitByRyan/Hive) | Agent 实践 | Rust · Tokio · Axum · SQLite | 工程预览 |
 | [CommitByRyan.github.io](https://github.com/CommitByRyan/CommitByRyan.github.io) | 个人站点 | Docsify + GitHub Pages | 维护中 |
 | [Ryan-links](https://github.com/CommitByRyan/Ryan-links) | 个人站点 | Vue 3 + Vite | 维护中 |
 | [quiet-tech-style](https://github.com/CommitByRyan/quiet-tech-style) | 设计规范 | 纯 CSS + 令牌 | v1.0 可用 |
@@ -90,6 +91,28 @@
 ---
 
 ## 二、Agent 实践
+
+### Hive
+
+> 本地优先的多 Agent 工作台：把任务拆成可并行、可恢复的 DAG，在单进程内统一调度、审批与持久化。
+
+| | |
+| --- | --- |
+| 技术栈 | Rust 2021、Tokio、Axum、SQLite（WAL） |
+| 规模 | 14 个 crate；304 项测试通过、1 项按需忽略 |
+| 状态 | 工程预览 |
+
+**核心设计**
+
+- **统一执行层级**：`Mission → Run → Node → Agent Session → Turn`，状态机、租约、重试和取消都在同一内核内处理；
+- **事件是权威增量**：状态转移与事件同事务提交，客户端按 `seq` 游标补偿，进程重启后可恢复未完成节点；
+- **节点级资源边界**：每个节点拥有独立 lease、attempt、预算和审批，不因单个节点等待而阻塞其他并行分支；
+- **写入隔离**：代码 Agent 默认进入独立 Git worktree，通过结构化 Handoff 交接，由集成者预览、合并与回收；
+- **安全默认拒绝**：路径、网络、Shell 和副作用工具统一经过策略与审批；Windows 文件访问走授权句柄，模型出网固定到已校验地址。
+
+**当前边界**：H09c 可观测性与保留仍在进行，H11 发布与迁移尚未开始；当前 `main` 基线的格式检查、Clippy 和 304 项测试均通过。
+
+📄 [仓库](https://github.com/CommitByRyan/Hive)
 
 ### agent-craft
 
@@ -232,6 +255,7 @@
 | --- | --- |
 | 可用 | 有真实使用场景，接口稳定 |
 | 维护中 | 还在改，可能有不兼容变更 |
+| 工程预览 | 主线可运行，功能与接口仍可能变化 |
 | 结项 | 课程已结束，代码保留可跑，不再加功能 |
 | 归档 | 仅存材料，不再更新 |
 
