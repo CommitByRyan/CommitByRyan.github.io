@@ -88,6 +88,8 @@
 
 它的价值在于把「我记得要检查」变成「每次都被检查」。这条规则的第一次执行对象就是它自己：本站的项目页正是在它上线后同步的。
 
+📄 相关文章：[10 发布守门员](_posts/10-github-publish-guardrails.md)
+
 ---
 
 ## 二、Agent 实践
@@ -113,7 +115,7 @@
 
 **当前边界**：H01–H15 已收口；当前 `main` 上 Rust 470 项测试通过、1 项忽略，桌面 `npm run build` 通过、Vitest 35 项通过、1 项跳过。代码签名、自动更新与云端发布仍未开始。
 
-📄 [仓库](https://github.com/CommitByRyan/Hive)
+📄 相关文章：[07 编排内核](_posts/07-hive-orchestration-core.md)｜[08 桌面控制台](_posts/08-hive-desktop-console.md)｜[仓库](https://github.com/CommitByRyan/Hive)
 
 ### agent-craft
 
@@ -135,7 +137,7 @@
 
 **为什么单独建仓**：稳定习惯、一次性实验和时间线有不同的更新频率。全部写进一个 `AGENTS.md` 会越来越臃肿；只留最终结论，又会丢掉“为什么后来改了做法”。仓库用结构把这些内容分开，再用模板保证新记录不会漏掉证据。
 
-📄 [仓库](https://github.com/CommitByRyan/agent-craft)
+📄 相关文章：[09 agent-craft](_posts/09-agent-craft.md)｜[仓库](https://github.com/CommitByRyan/agent-craft)
 
 ---
 
@@ -193,7 +195,7 @@
 
 **本站就用它**：你现在看到的暗色首屏、编号版块、发丝线分隔，都来自这套规范。
 
-📄 [在线演示](https://commitbyryan.github.io/quiet-tech-style/)｜[仓库](https://github.com/CommitByRyan/quiet-tech-style)
+📄 相关文章：[11 静默科技](_posts/11-quiet-tech-style.md)｜[在线演示](https://commitbyryan.github.io/quiet-tech-style/)｜[仓库](https://github.com/CommitByRyan/quiet-tech-style)
 
 ---
 
@@ -217,6 +219,8 @@
 
 > **仓库名与内容不一致**：`online-cinema-ticket` 是初期的电影票项目名，需求后来改成点餐，仓库名沿用至今。README 开头有显式说明——这类历史包袱不藏，写清楚比改名安全。
 
+📄 相关文章：[12 课程项目复盘](_posts/12-coursework-retrospective.md)
+
 ### parking-lot-management-system
 
 > 停车场管理系统：车辆进出、车位监控、收费结算。
@@ -231,6 +235,8 @@
 
 仓库 README 里保留了完整的**分工表**——六个人各自负责哪块写得清清楚楚。小组作业该这样留痕。
 
+📄 相关文章：[12 课程项目复盘](_posts/12-coursework-retrospective.md)
+
 ### ParkingWeb
 
 > 停车场项目的材料归档：项目汇报 PPT 与分散考核报告。
@@ -241,6 +247,8 @@
 | 状态 | 归档 |
 
 代码在 [parking-lot-management-system](https://github.com/CommitByRyan/parking-lot-management-system)，这里是交付材料。分开存是为了让代码仓库保持干净——11 MB 的二进制文档不该和源码混在一起。
+
+📄 相关文章：[12 课程项目复盘](_posts/12-coursework-retrospective.md)
 
 ---
 

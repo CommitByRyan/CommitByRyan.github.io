@@ -185,4 +185,4 @@ python huixie.py assemble 某书 2 --cap 2000 --json
 
 ---
 
-上一篇：[单章上下文 12k 硬预算](05-huixie-context-budget.md)｜下一篇：暂无
+上一篇：[单章上下文 12k 硬预算](05-huixie-context-budget.md)｜下一篇：[07 Hive：把多 Agent 编排做成可恢复的内核](07-hive-orchestration-core.md)

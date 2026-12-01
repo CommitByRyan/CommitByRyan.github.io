@@ -4,12 +4,12 @@
 <h1>把做过的事<br>拆开写清楚<em>。</em></h1>
 <p class="lead">不写「十分钟入门」式的整理稿。每篇对应一个真实落地的项目：为什么这么做、踩了什么坑、最后跑出什么数。代码能跑，数据可复现。</p>
 <div class="lp-nav">
-<a class="is-primary" href="#/_posts/04-huixie-state-machine.md">读最新一篇 →</a>
+<a class="is-primary" href="#/_posts/07-hive-orchestration-core.md">读最新一篇 →</a>
 <a href="#/projects.md">项目总览</a>
 <a href="https://github.com/CommitByRyan">GitHub</a>
 </div>
 <div class="lp-stats">
-<div><b>06</b><span>技术笔记</span></div>
+<div><b>12</b><span>技术笔记</span></div>
 <div><b>11</b><span>公开仓库</span></div>
 <div><b>95.3<i>%</i></b><span>上下文压缩</span></div>
 <div><b>41</b><span>端到端断言</span></div>
@@ -21,9 +21,15 @@
 <div class="lp-head">
 <div class="no">01</div>
 <h2>在做的事</h2>
-<p>三个项目，一条主线：把长篇写作里能用程序保证的部分，从人手里拿走。</p>
+<p>四个项目，两条主线：把长篇写作里能用程序保证的部分拿走，把多 Agent 执行做成可恢复的内核。</p>
 </div>
 <div class="lp-cards">
+<a class="lp-card" href="#/_posts/07-hive-orchestration-core.md">
+<div class="kicker">Rust · Tauri</div>
+<h3>Hive · 多 Agent 工作台</h3>
+<p>Mission → Run → Node 的可恢复编排内核，状态与事件同事务提交，桌面端以 sidecar 闭环。</p>
+<div class="meta">15 crate · 470 项测试 · 工程预览</div>
+</a>
 <a class="lp-card" href="#/_posts/04-huixie-state-machine.md">
 <div class="kicker">Python · 零依赖</div>
 <h3>徽写 · 长篇写作工作流</h3>
@@ -80,6 +86,36 @@
 <a class="lp-item" href="#/_posts/06-huixie-testable-workflow.md">
 <span class="no">06</span>
 <span class="ttl">给 AI 工作流写测试<small>最危险的不是脚本报错，是报错时被判成通过</small></span>
+<span class="arrow">→</span>
+</a>
+<a class="lp-item" href="#/_posts/07-hive-orchestration-core.md">
+<span class="no">07</span>
+<span class="ttl">Hive：把多 Agent 编排做成可恢复的内核<small>221 个提交、40,443 行 Rust 的取舍</small></span>
+<span class="arrow">→</span>
+</a>
+<a class="lp-item" href="#/_posts/08-hive-desktop-console.md">
+<span class="no">08</span>
+<span class="ttl">Hive 桌面控制台：Tauri + sidecar 的四个坑<small>随机端口、内存 token、常驻路由与 409</small></span>
+<span class="arrow">→</span>
+</a>
+<a class="lp-item" href="#/_posts/09-agent-craft.md">
+<span class="no">09</span>
+<span class="ttl">agent-craft：把「怎么用 Agent」写成仓库<small>原则、工作流、实验、决策与演进分层</small></span>
+<span class="arrow">→</span>
+</a>
+<a class="lp-item" href="#/_posts/10-github-publish-guardrails.md">
+<span class="no">10</span>
+<span class="ttl">发布守门员：把「我记得要检查」变成「每次都被检查」<small>五条署名红线与规则 6 的站点同步</small></span>
+<span class="arrow">→</span>
+</a>
+<a class="lp-item" href="#/_posts/11-quiet-tech-style.md">
+<span class="no">11</span>
+<span class="ttl">静默科技：一套带理由的视觉约束<small>五条硬规则，每条都写着为什么</small></span>
+<span class="arrow">→</span>
+</a>
+<a class="lp-item" href="#/_posts/12-coursework-retrospective.md">
+<span class="no">12</span>
+<span class="ttl">课程项目复盘：点餐系统与停车场<small>名字债、安全债与可复现交付</small></span>
 <span class="arrow">→</span>
 </a>
 </div>

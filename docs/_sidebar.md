@@ -6,6 +6,13 @@
   - [02 大二，我为自己的技术能力打造门户](_posts/02-deploy-navigation-site.md)
 - **项目复盘**
   - [03 给番茄作家后台写一个 MCP 服务](_posts/03-fanqie-writer-mcp.md)
+  - [10 发布守门员](_posts/10-github-publish-guardrails.md)
+  - [11 静默科技](_posts/11-quiet-tech-style.md)
+  - [12 课程项目复盘](_posts/12-coursework-retrospective.md)
+- **Agent 实践**
+  - [07 Hive：把多 Agent 编排做成可恢复的内核](_posts/07-hive-orchestration-core.md)
+  - [08 Hive 桌面控制台](_posts/08-hive-desktop-console.md)
+  - [09 agent-craft](_posts/09-agent-craft.md)
 - **徽写 · 长篇写作工作流**
   - [04 长篇小说的状态机](_posts/04-huixie-state-machine.md)
   - [05 单章上下文 12k 硬预算](_posts/05-huixie-context-budget.md)

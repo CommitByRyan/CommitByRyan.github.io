@@ -16,6 +16,12 @@
 | 04 | [长篇小说的状态机](docs/_posts/04-huixie-state-machine.md) | 静态设定与动态状态分离、伏笔四态 |
 | 05 | [单章上下文 12k 硬预算](docs/_posts/05-huixie-context-budget.md) | 从 8.7 万字符压到 4 千 |
 | 06 | [给 AI 工作流写测试](docs/_posts/06-huixie-testable-workflow.md) | 闸门 fail-open、41 项断言、品牌门禁 |
+| 07 | [Hive：把多 Agent 编排做成可恢复的内核](docs/_posts/07-hive-orchestration-core.md) | 执行层级、事件同事务、租约恢复、审批信任根 |
+| 08 | [Hive 桌面控制台](docs/_posts/08-hive-desktop-console.md) | sidecar 握手、token、常驻路由、终态 409 |
+| 09 | [agent-craft：把「怎么用 Agent」写成仓库](docs/_posts/09-agent-craft.md) | 原则 / 工作流 / 实验 / 决策 / 演进分层 |
+| 10 | [发布守门员](docs/_posts/10-github-publish-guardrails.md) | 五条署名红线、规则 6、数量是易腐数据 |
+| 11 | [静默科技：一套带理由的视觉约束](docs/_posts/11-quiet-tech-style.md) | 五条硬规则、令牌层与组件层 |
+| 12 | [课程项目复盘](docs/_posts/12-coursework-retrospective.md) | 名字债、安全债、分工留痕、可复现交付 |
 
 ## 项目
 
@@ -54,7 +60,13 @@
 │  │  ├─03-fanqie-writer-mcp.md
 │  │  ├─04-huixie-state-machine.md
 │  │  ├─05-huixie-context-budget.md
-│  │  └─06-huixie-testable-workflow.md
+│  │  ├─06-huixie-testable-workflow.md
+│  │  ├─07-hive-orchestration-core.md
+│  │  ├─08-hive-desktop-console.md
+│  │  ├─09-agent-craft.md
+│  │  ├─10-github-publish-guardrails.md
+│  │  ├─11-quiet-tech-style.md
+│  │  └─12-coursework-retrospective.md
 │  └─.nojekyll                   # 禁用 Jekyll，否则 _posts/_sidebar 会被忽略
 ├─LICENSE
 └─README.md
