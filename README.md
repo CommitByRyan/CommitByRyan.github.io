@@ -27,7 +27,7 @@
 | [fanqie-writer-mcp](https://github.com/CommitByRyan/fanqie-writer-mcp) | 写作工具链 | Node.js（零依赖）· MCP | 可用 |
 | [github-publish-guardrails](https://github.com/CommitByRyan/github-publish-guardrails) | 写作工具链 | Markdown 技能包 | v1.2 可用 |
 | [agent-craft](https://github.com/CommitByRyan/agent-craft) | Agent 实践 | Markdown + Mermaid | 持续更新 |
-| [Hive](https://github.com/CommitByRyan/Hive) | Agent 实践 | Rust · Tokio · Axum · SQLite | 工程预览 |
+| [Hive](https://github.com/CommitByRyan/Hive) | Agent 实践 | Rust · Tokio · Axum · SQLite · Tauri/React | 工程预览 |
 | [CommitByRyan.github.io](https://github.com/CommitByRyan/CommitByRyan.github.io) | 个人站点 | Docsify + GitHub Pages | 维护中 |
 | [Ryan-links](https://github.com/CommitByRyan/Ryan-links) | 个人站点 | Vue 3 + Vite | 维护中 |
 | [quiet-tech-style](https://github.com/CommitByRyan/quiet-tech-style) | 设计规范 | 纯 CSS + 令牌 | v1.0 可用 |

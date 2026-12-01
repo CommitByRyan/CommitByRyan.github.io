@@ -101,7 +101,7 @@
 <a class="lp-card" href="#/projects.md">
 <div class="kicker">02 / Agent practice</div>
 <h3>Agent 实践</h3>
-<p>本地优先的 Agent 执行内核，以及稳定原则、可复用工作流和可追溯的使用演进。</p>
+<p>本地优先的 Agent 执行内核与桌面控制台，以及稳定原则、可复用工作流和可追溯的使用演进。</p>
 <div class="meta">2 个仓库 · 持续更新</div>
 </a>
 <a class="lp-card" href="#/projects.md">
