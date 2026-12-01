@@ -174,7 +174,7 @@
 </div>
 <div class="lp-facts">
 <div><span>站点</span><b>Docsify + Pages</b></div>
-<div><span>主力语言</span><b>Python / Java / JS</b></div>
+<div><span>主力语言</span><b>Rust / Python / Java / JS</b></div>
 <div><span>在写</span><b>长篇连载 · 技术笔记</b></div>
 <div><span>许可</span><b>MIT</b></div>
 <div><span>仓库</span><b>CommitByRyan</b></div>
