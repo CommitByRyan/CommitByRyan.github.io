@@ -16,6 +16,7 @@
 | [CommitByRyan.github.io](https://github.com/CommitByRyan/CommitByRyan.github.io) | 个人站点 | Docsify + GitHub Pages | 维护中 |
 | [Ryan-links](https://github.com/CommitByRyan/Ryan-links) | 个人站点 | Vue 3 + Vite | 维护中 |
 | [quiet-tech-style](https://github.com/CommitByRyan/quiet-tech-style) | 设计规范 | 纯 CSS + 令牌 | v1.0 可用 |
+| [EchoLingo](https://github.com/CommitByRyan/EchoLingo) | 语言与效率 | Python 3.12 · faster-whisper · NLLB-200 · Tkinter | v0.1 可用 |
 | [online-cinema-ticket](https://github.com/CommitByRyan/online-cinema-ticket) | 课程项目 | Spring Boot + MyBatis + Thymeleaf | 结项 |
 | [parking-lot-management-system](https://github.com/CommitByRyan/parking-lot-management-system) | 课程项目 | JSP + Servlet + MySQL | 结项 |
 | [ParkingWeb](https://github.com/CommitByRyan/ParkingWeb) | 课程项目 | 材料归档（PPT / 报告） | 归档 |
@@ -199,7 +200,29 @@
 
 ---
 
-## 五、课程项目
+## 五、语言与效率
+
+### EchoLingo · 回响同传
+
+> 本地优先的英中实时同声传译舱：系统声音进，双语字幕出；默认不联网，音频不出机器。
+
+| | |
+| --- | --- |
+| 技术栈 | Python 3.12、Tkinter/ttk、faster-whisper、CTranslate2、NLLB-200、SQLite |
+| 规模 | 24 个 Python 源文件、约 3,042 行；另 3 个 pytest 文件 |
+| 状态 | v0.1 可用 |
+
+**核心链路**：系统回环 / 麦克风 → 16 kHz PCM → 能量 VAD → `faster-whisper small.en` int8 → `NLLB-200 distilled 600M` int8 → 双语字幕。
+
+**界面**：ECHO COCKPIT 三栏舞台，`LIVE / LOG / CFG / FM` 导航，Focus Mode，遥测侧栏，置顶 / 半透明 / 点击穿透悬浮层；1080 / 900 / 760 三档布局验收通过。
+
+**性能与边界**：CPU-only；本机 UI 探针空载约 1.56% 单核、实时约 2.73% 单核；真实字幕延迟约 1.5–3 秒，不是 <500 ms 会议同传。默认离线，云端 provider 可选，Key 只走环境变量。
+
+📄 [仓库](https://github.com/CommitByRyan/EchoLingo)
+
+---
+
+## 六、课程项目
 
 这组是我在校课程作业。**如实标注：它们是小组项目，不是个人作品。**
 
@@ -254,7 +277,7 @@
 
 ## 关于这些仓库的几条约定
 
-**许可**：各仓库以自身 `LICENSE` 为准。课程项目 `online-cinema-ticket` 使用 Apache-2.0；`agent-craft` 当前保留所有权利。
+**许可**：各仓库以自身 `LICENSE` 为准。课程项目 `online-cinema-ticket` 使用 Apache-2.0；`agent-craft` 与 `EchoLingo` 当前保留所有权利；EchoLingo 依赖的 NLLB-200 权重遵循 CC-BY-NC 4.0。
 
 **课程项目的边界**：小组作业标注团队规模与分工，不写成个人作品。代码能公开是因为课程允许，但署名权属于每个人。
 

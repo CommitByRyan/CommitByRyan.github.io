@@ -25,7 +25,7 @@
 
 ## 项目
 
-全部公开仓库的汇总页：[docs/projects.md](docs/projects.md)
+全部项目仓库的汇总页：[docs/projects.md](docs/projects.md)
 
 | 项目 | 类别 | 技术栈 | 状态 |
 | --- | --- | --- | --- |
@@ -37,11 +37,12 @@
 | [CommitByRyan.github.io](https://github.com/CommitByRyan/CommitByRyan.github.io) | 个人站点 | Docsify + GitHub Pages | 维护中 |
 | [Ryan-links](https://github.com/CommitByRyan/Ryan-links) | 个人站点 | Vue 3 + Vite | 维护中 |
 | [quiet-tech-style](https://github.com/CommitByRyan/quiet-tech-style) | 设计规范 | 纯 CSS + 令牌 | v1.0 可用 |
+| [EchoLingo](https://github.com/CommitByRyan/EchoLingo) | 语言与效率 | Python 3.12 · faster-whisper · NLLB-200 · Tkinter | v0.1 可用 |
 | [online-cinema-ticket](https://github.com/CommitByRyan/online-cinema-ticket) | 课程项目 | Spring Boot + MyBatis + Thymeleaf | 结项 |
 | [parking-lot-management-system](https://github.com/CommitByRyan/parking-lot-management-system) | 课程项目 | JSP + Servlet + MySQL | 结项 |
 | [ParkingWeb](https://github.com/CommitByRyan/ParkingWeb) | 课程项目 | 材料归档（PPT / 报告） | 归档 |
 
-按用途分为写作工具链（huixie、fanqie-writer-mcp、github-publish-guardrails）、Agent 实践（Hive、agent-craft）、个人站点（本站、Ryan-links）、设计规范（quiet-tech-style）、课程项目（点餐系统、停车场管理系统、材料归档），每条标注技术栈、规模与状态。课程项目如实标注小组规模，不写成个人作品。
+按用途分为写作工具链（huixie、fanqie-writer-mcp、github-publish-guardrails）、Agent 实践（Hive、agent-craft）、个人站点（本站、Ryan-links）、设计规范（quiet-tech-style）、语言与效率（EchoLingo）、课程项目（点餐系统、停车场管理系统、材料归档），每条标注技术栈、规模与状态。课程项目如实标注小组规模，不写成个人作品。
 
 ## 目录结构
 
@@ -50,7 +51,7 @@
 ├─docs/                          # GitHub Pages 发布目录
 │  ├─index.html                  # Docsify 入口与配置
 │  ├─README.md                   # 首页（站点门面 + 索引）
-│  ├─projects.md                 # 项目总览（全部公开仓库）
+│  ├─projects.md                 # 项目总览（全部项目仓库）
 │  ├─_sidebar.md                 # 侧边栏目录（分组）
 │  ├─_404.md                     # 404 页面
 │  ├─assets/theme.css            # 首页品牌化主题（暗色首屏、数字条、滚动入场）
