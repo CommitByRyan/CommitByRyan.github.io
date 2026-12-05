@@ -17,6 +17,7 @@
 | [Ryan-links](https://github.com/CommitByRyan/Ryan-links) | 个人站点 | Vue 3 + Vite | 维护中 |
 | [quiet-tech-style](https://github.com/CommitByRyan/quiet-tech-style) | 设计规范 | 纯 CSS + 令牌 | v1.0 可用 |
 | [EchoLingo](https://github.com/CommitByRyan/EchoLingo) | 语言与效率 | Python 3.12 · faster-whisper · NLLB-200 · Tkinter | v0.1 可用 |
+| [dual-system-info-manager](https://github.com/CommitByRyan/dual-system-info-manager) | 信息系统 | React 19 · Vite 7 · TanStack Router · Supabase · Tailwind CSS v4 | 在线演示 |
 | [online-cinema-ticket](https://github.com/CommitByRyan/online-cinema-ticket) | 课程项目 | Spring Boot + MyBatis + Thymeleaf | 结项 |
 | [parking-lot-management-system](https://github.com/CommitByRyan/parking-lot-management-system) | 课程项目 | JSP + Servlet + MySQL | 结项 |
 | [ParkingWeb](https://github.com/CommitByRyan/ParkingWeb) | 课程项目 | 材料归档（PPT / 报告） | 归档 |
@@ -222,7 +223,31 @@
 
 ---
 
-## 六、课程项目
+## 六、信息系统
+
+### dual-system-info-manager · 双系统信息管理平台
+
+> 面向两套业务体系的条目归档与订阅下发平台：管理员建号、用户维护自己的信息，订阅链接由管理员统一推送。
+
+| | |
+| --- | --- |
+| 技术栈 | React 19、Vite 7、TanStack Router、TanStack Query、Supabase（PostgreSQL + RLS + Edge Functions）、Tailwind CSS v4、Radix UI |
+| 规模 | 73 个源文件、约 36 万字节；含 `functions/` 边缘函数与 `migrations/` SQL |
+| 状态 | 在线演示 |
+
+**角色与流程**：管理员在后台建号并分配角色，登录后按角色自动分流到各自的入口；用户维护条目、生成自己的订阅链接，管理员负责把链接推送给对应账号。
+
+**数据边界**：条目与账号数据落在 Supabase，行级安全策略（RLS）保证用户只能读到自己的记录；建号与推送这类高权限动作走 Edge Functions，前端拿不到 service role 密钥。
+
+**部署**：静态站点托管在 GitHub Pages 子路径 `/dual-system-info-manager/`，构建时注入 `VITE_BASE_PATH`，路由使用 `basepath` 前缀，`public/404.html` 做 SPA 回退，刷新深层路由不会落到 GitHub 的 404。
+
+> **边界说明**：登录、建号与推送依赖 Supabase 云端项目，上游免费额度到期后仅静态页面可用。数据表结构与边缘函数源码都在仓库里，换一套自己的 Supabase 项目即可重新跑通。
+
+📄 [仓库](https://github.com/CommitByRyan/dual-system-info-manager)｜[在线演示](https://commitbyryan.github.io/dual-system-info-manager/)
+
+---
+
+## 七、课程项目
 
 这组是我在校课程作业。**如实标注：它们是小组项目，不是个人作品。**
 
@@ -288,6 +313,7 @@
 | 可用 | 有真实使用场景，接口稳定 |
 | 维护中 | 还在改，可能有不兼容变更 |
 | 工程预览 | 主线可运行，功能与接口仍可能变化 |
+| 在线演示 | 有公开可访问的部署，可直接体验 |
 | 结项 | 课程已结束，代码保留可跑，不再加功能 |
 | 归档 | 仅存材料，不再更新 |
 
