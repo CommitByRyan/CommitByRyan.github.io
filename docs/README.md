@@ -161,8 +161,8 @@
 <a class="lp-card" href="#/projects.md">
 <div class="kicker">06 / Information systems</div>
 <h3>信息系统</h3>
-<p>双系统信息管理平台：内置管理员维护账号与订阅推送，普通用户可独立注册，Supabase RLS 隔离数据。</p>
-<div class="meta">1 个仓库 · 独立注册 · 在线演示</div>
+<p>双系统信息管理平台：内置管理员维护账号与订阅推送，普通用户可独立注册，纸墨风格界面适配桌面与手机。</p>
+<div class="meta">1 个仓库 · 独立注册 · 界面精修 · 在线演示</div>
 </a>
 <a class="lp-card" href="#/projects.md">
 <div class="kicker">07 / Coursework</div>

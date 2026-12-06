@@ -17,7 +17,7 @@
 | [Ryan-links](https://github.com/CommitByRyan/Ryan-links) | 个人站点 | Vue 3 + Vite | 维护中 |
 | [quiet-tech-style](https://github.com/CommitByRyan/quiet-tech-style) | 设计规范 | 纯 CSS + 令牌 | v1.0 可用 |
 | [EchoLingo](https://github.com/CommitByRyan/EchoLingo) | 语言与效率 | Python 3.12 · faster-whisper · NLLB-200 · Tkinter | v0.1 可用 |
-| [dual-system-info-manager](https://github.com/CommitByRyan/dual-system-info-manager) | 信息系统 | React 19 · Vite 7 · TanStack Router · Supabase · Tailwind CSS v4 | 免费直发 · 独立注册 · 在线演示 |
+| [dual-system-info-manager](https://github.com/CommitByRyan/dual-system-info-manager) | 信息系统 | React 19 · Vite 7 · TanStack Router · Supabase · Tailwind CSS v4 | 免费直发 · 独立注册 · 界面精修 · 在线演示 |
 | [online-cinema-ticket](https://github.com/CommitByRyan/online-cinema-ticket) | 课程项目 | Spring Boot + MyBatis + Thymeleaf | 结项 |
 | [parking-lot-management-system](https://github.com/CommitByRyan/parking-lot-management-system) | 课程项目 | JSP + Servlet + MySQL | 结项 |
 | [ParkingWeb](https://github.com/CommitByRyan/ParkingWeb) | 课程项目 | 材料归档（PPT / 报告） | 归档 |
@@ -233,13 +233,15 @@
 | --- | --- |
 | 技术栈 | React 19、Vite 7、TanStack Router、TanStack Query、Supabase（PostgreSQL + RLS + Edge Functions）、Tailwind CSS v4、Radix UI |
 | 规模 | 73 个源文件、约 36 万字节；含 `functions/` 边缘函数与 `migrations/` SQL |
-| 状态 | 免费直发 · 独立注册 · 内置管理员 |
+| 状态 | 免费直发 · 独立注册 · 内置管理员 · 界面精修 |
 
 **角色与流程**：公开页可独立注册普通账号，注册后只获得用户角色；管理员账号由数据库迁移内置，登录后进入管理端。管理员负责建号、审阅与订阅推送，用户维护自己的信息条目；订阅链接推送后用户立即可见，收款由管理员线下处理。
 
 **数据边界**：条目与账号数据落在 Supabase，行级安全策略（RLS）保证用户只能读到自己的记录；建号与推送这类高权限动作走 Edge Functions，前端拿不到 service role 密钥。
 
 **部署**：静态站点托管在 GitHub Pages 子路径 `/dual-system-info-manager/`，构建时注入 `VITE_BASE_PATH`，路由使用 `basepath` 前缀，`public/404.html` 做 SPA 回退，刷新深层路由不会落到 GitHub 的 404。
+
+**界面**：登录与注册页采用纸墨双栏布局，桌面突出信息层级，手机表单顶部对齐；管理端与用户工作台共用紧凑导航、状态标签、加载/空态和输入反馈，通过桌面与手机视口截图及静态检测。
 
 > **边界说明**：登录、建号与推送依赖 Supabase 云端项目，上游免费额度到期后仅静态页面可用。数据表结构与边缘函数源码都在仓库里，换一套自己的 Supabase 项目即可重新跑通。
 
