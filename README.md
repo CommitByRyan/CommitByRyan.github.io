@@ -34,7 +34,7 @@
 | [github-publish-guardrails](https://github.com/CommitByRyan/github-publish-guardrails) | 写作工具链 | Markdown 技能包 | v1.2 可用 |
 | [agent-craft](https://github.com/CommitByRyan/agent-craft) | Agent 实践 | Markdown + Mermaid | 持续更新 |
 | [Hive](https://github.com/CommitByRyan/Hive) | Agent 实践 | Rust · Tokio · Axum · SQLite · Tauri/React | 工程预览 |
-| [agenthub-learning](https://github.com/CommitByRyan/agenthub-learning) | Agent 实践 | React 19 · Vite 7 · TanStack Router · Supabase · Tailwind CSS v4 | 可用 · 在线演示 |
+| [agenthub-learning](https://github.com/CommitByRyan/agenthub-learning) | Agent 实践 | React 19 · Vite 7 · TanStack Router · Tailwind CSS v4 | 可用 · 本机账号 · 在线演示 |
 | [CommitByRyan.github.io](https://github.com/CommitByRyan/CommitByRyan.github.io) | 个人站点 | Docsify + GitHub Pages | 维护中 |
 | [Ryan-links](https://github.com/CommitByRyan/Ryan-links) | 个人站点 | Vue 3 + Vite | 维护中 |
 | [quiet-tech-style](https://github.com/CommitByRyan/quiet-tech-style) | 设计规范 | 纯 CSS + 令牌 | v1.0 可用 |

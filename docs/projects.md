@@ -13,7 +13,7 @@
 | [github-publish-guardrails](https://github.com/CommitByRyan/github-publish-guardrails) | 写作工具链 | Markdown 技能包 | v1.2 可用 |
 | [agent-craft](https://github.com/CommitByRyan/agent-craft) | Agent 实践 | Markdown + Mermaid | 持续更新 |
 | [Hive](https://github.com/CommitByRyan/Hive) | Agent 实践 | Rust · Tokio · Axum · SQLite | 工程预览 |
-| [agenthub-learning](https://github.com/CommitByRyan/agenthub-learning) | Agent 实践 | React 19 · Vite 7 · TanStack Router · Supabase · Tailwind CSS v4 | 可用 · 在线演示 |
+| [agenthub-learning](https://github.com/CommitByRyan/agenthub-learning) | Agent 实践 | React 19 · Vite 7 · TanStack Router · Tailwind CSS v4 | 可用 · 本机账号 · 在线演示 |
 | [CommitByRyan.github.io](https://github.com/CommitByRyan/CommitByRyan.github.io) | 个人站点 | Docsify + GitHub Pages | 维护中 |
 | [Ryan-links](https://github.com/CommitByRyan/Ryan-links) | 个人站点 | Vue 3 + Vite | 维护中 |
 | [quiet-tech-style](https://github.com/CommitByRyan/quiet-tech-style) | 设计规范 | 纯 CSS + 令牌 | v1.0 可用 |
@@ -149,15 +149,15 @@
 
 | | |
 | --- | --- |
-| 技术栈 | React 19、Vite 7、TanStack Router、Supabase、Tailwind CSS v4 |
+| 技术栈 | React 19、Vite 7、TanStack Router、Tailwind CSS v4 |
 | 规模 | 63 个源码 / 配置文件；含 Edge Function、数据库迁移与 GitHub Actions |
 | 状态 | 可用 · 在线演示 |
 
 **迁移与部署**：源码从预览页面的 `?raw` 模块与 source map 恢复，清理运行平台注入脚本后补齐 Vite 配置、CI 与 Pages 工作流。构建时从 GitHub Actions Variables 注入公开配置，避免把值写死在仓库里。
 
-**站点能力**：课程、项目与资源分类浏览；登录、注册与账号相关入口保留；`base` 路径按 `/agenthub-learning/` 构建，`public/404.html` 负责深层路由回退。
+**站点能力**：课程、项目与资源分类浏览；用户名密码与邮箱验证码注册均在本机完成，密码只保存随机盐与 SHA-256 摘要；学习进度按账号保存在浏览器。`base` 路径按 `/agenthub-learning/` 构建，`public/404.html` 负责深层路由回退。
 
-> **云端边界**：原 Supabase 项目属于免费体验环境，额度到期后需要换成自己的公开配置才能继续使用账号数据；静态内容与 GitHub Pages 部署不依赖该额度。
+> **账号边界**：原 Supabase 免费体验环境到期后不可用，现已移除账号与进度对它的依赖；本地账号和进度不会跨设备同步。
 
 📄 [仓库](https://github.com/CommitByRyan/agenthub-learning)｜[在线演示](https://commitbyryan.github.io/agenthub-learning/)
 
