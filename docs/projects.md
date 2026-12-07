@@ -17,6 +17,7 @@
 | [Ryan-links](https://github.com/CommitByRyan/Ryan-links) | 个人站点 | Vue 3 + Vite | 维护中 |
 | [quiet-tech-style](https://github.com/CommitByRyan/quiet-tech-style) | 设计规范 | 纯 CSS + 令牌 | v1.0 可用 |
 | [EchoLingo](https://github.com/CommitByRyan/EchoLingo) | 语言与效率 | Python 3.12 · faster-whisper · NLLB-200 · Tkinter | v0.1 可用 |
+| [dsa-visual-lab](https://github.com/CommitByRyan/dsa-visual-lab) | 可视化学习 | Taro 4.2 · React 18 · TypeScript · GitHub Pages | 可用 · 三语言代码实验室 · 在线演示 |
 | [dual-system-info-manager](https://github.com/CommitByRyan/dual-system-info-manager) | 信息系统 | React 19 · Vite 7 · TanStack Router · Supabase · Tailwind CSS v4 | 免费直发 · 独立注册 · 馆藏档案终端视觉 · 在线演示 |
 | [online-cinema-ticket](https://github.com/CommitByRyan/online-cinema-ticket) | 课程项目 | Spring Boot + MyBatis + Thymeleaf | 结项 |
 | [parking-lot-management-system](https://github.com/CommitByRyan/parking-lot-management-system) | 课程项目 | JSP + Servlet + MySQL | 结项 |
@@ -249,7 +250,33 @@
 
 ---
 
-## 七、课程项目
+## 七、可视化学习
+
+### dsa-visual-lab · 数据结构看得见
+
+> 用状态帧动画拆解 25 个数据结构与算法单元，并为每道例题配 Python / C++ / Java 三份逐行注释实现。
+
+| | |
+| --- | --- |
+| 技术栈 | Taro 4.2、React 18、TypeScript、Vite、Tailwind CSS v4、Zustand |
+| 规模 | 25 个可视化单元、25 道三语言例题；H5 与微信小程序双端构建 |
+| 状态 | 可用 · 在线演示 |
+
+**核心设计**
+
+- **状态帧动画**：每一帧保存完整节点与连线快照，前进、后退、拖动进度都直接取帧，不依赖反向计算；
+- **双向定位**：动画帧与源码通过伪代码行号关联，可从动画跳到对应代码行，也可从代码回到动画步骤；
+- **本地优先**：学习进度、收藏和播放偏好只写本机存储，不依赖账号；
+- **双端交付**：H5 自动部署到 GitHub Pages，微信小程序产物输出到 `dist/`；
+- **诚实边界**：小程序内没有编译与判题环境，代码实验室只做阅读、着色与样例输出对拍。
+
+> **云端边界**：项目从 Meoo 免费体验项目完整迁出；免费云服务到期后，公开 H5 使用本地素材与占位云端配置运行，页面和学习功能不受影响。判题转发函数与数据库迁移仍保留在仓库中，重新配置自己的 Supabase 项目即可再接真实判题。
+
+📄 [仓库](https://github.com/CommitByRyan/dsa-visual-lab)｜[在线演示](https://commitbyryan.github.io/dsa-visual-lab/)
+
+---
+
+## 八、课程项目
 
 这组是我在校课程作业。**如实标注：它们是小组项目，不是个人作品。**
 
