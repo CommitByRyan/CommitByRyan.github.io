@@ -13,6 +13,7 @@
 | [github-publish-guardrails](https://github.com/CommitByRyan/github-publish-guardrails) | 写作工具链 | Markdown 技能包 | v1.2 可用 |
 | [agent-craft](https://github.com/CommitByRyan/agent-craft) | Agent 实践 | Markdown + Mermaid | 持续更新 |
 | [Hive](https://github.com/CommitByRyan/Hive) | Agent 实践 | Rust · Tokio · Axum · SQLite | 工程预览 |
+| [agenthub-learning](https://github.com/CommitByRyan/agenthub-learning) | Agent 实践 | React 19 · Vite 7 · TanStack Router · Supabase · Tailwind CSS v4 | 可用 · 在线演示 |
 | [CommitByRyan.github.io](https://github.com/CommitByRyan/CommitByRyan.github.io) | 个人站点 | Docsify + GitHub Pages | 维护中 |
 | [Ryan-links](https://github.com/CommitByRyan/Ryan-links) | 个人站点 | Vue 3 + Vite | 维护中 |
 | [quiet-tech-style](https://github.com/CommitByRyan/quiet-tech-style) | 设计规范 | 纯 CSS + 令牌 | v1.0 可用 |
@@ -141,6 +142,24 @@
 **为什么单独建仓**：稳定习惯、一次性实验和时间线有不同的更新频率。全部写进一个 `AGENTS.md` 会越来越臃肿；只留最终结论，又会丢掉“为什么后来改了做法”。仓库用结构把这些内容分开，再用模板保证新记录不会漏掉证据。
 
 📄 相关文章：[09 agent-craft](_posts/09-agent-craft.md)｜[仓库](https://github.com/CommitByRyan/agent-craft)
+
+### agenthub-learning · AgentHub 学习站
+
+> 从 Meoo 免费体验项目逐页迁出的 AI Agent 系统学习站，保留课程、项目与资源索引，并在 GitHub Pages 上继续公开访问。
+
+| | |
+| --- | --- |
+| 技术栈 | React 19、Vite 7、TanStack Router、Supabase、Tailwind CSS v4 |
+| 规模 | 63 个源码 / 配置文件；含 Edge Function、数据库迁移与 GitHub Actions |
+| 状态 | 可用 · 在线演示 |
+
+**迁移与部署**：源码从预览页面的 `?raw` 模块与 source map 恢复，清理运行平台注入脚本后补齐 Vite 配置、CI 与 Pages 工作流。构建时从 GitHub Actions Variables 注入公开配置，避免把值写死在仓库里。
+
+**站点能力**：课程、项目与资源分类浏览；登录、注册与账号相关入口保留；`base` 路径按 `/agenthub-learning/` 构建，`public/404.html` 负责深层路由回退。
+
+> **云端边界**：原 Supabase 项目属于免费体验环境，额度到期后需要换成自己的公开配置才能继续使用账号数据；静态内容与 GitHub Pages 部署不依赖该额度。
+
+📄 [仓库](https://github.com/CommitByRyan/agenthub-learning)｜[在线演示](https://commitbyryan.github.io/agenthub-learning/)
 
 ---
 
