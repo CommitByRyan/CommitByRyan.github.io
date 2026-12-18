@@ -20,6 +20,7 @@
 | [EchoLingo](https://github.com/CommitByRyan/EchoLingo) | 语言与效率 | Python 3.12 · faster-whisper · NLLB-200 · Tkinter | v0.1 可用 |
 | [dsa-visual-lab](https://github.com/CommitByRyan/dsa-visual-lab) | 可视化学习 | Taro 4.2 · React 18 · TypeScript · GitHub Pages | 可用 · 三语言代码实验室 · 在线演示 |
 | [dual-system-info-manager](https://github.com/CommitByRyan/dual-system-info-manager) | 信息系统 | React 19 · Vite 7 · TanStack Router · Supabase · Tailwind CSS v4 | 免费直发 · 独立注册 · 馆藏档案终端视觉 · 在线演示 |
+| [object-profile-studio](https://github.com/CommitByRyan/object-profile-studio) | 内容生产 | Remotion 4 · React 19 · TypeScript · Node MCP · Python TTS | 模板 v1 · 可复用 |
 | [online-cinema-ticket](https://github.com/CommitByRyan/online-cinema-ticket) | 课程项目 | Spring Boot + MyBatis + Thymeleaf | 结项 |
 | [parking-lot-management-system](https://github.com/CommitByRyan/parking-lot-management-system) | 课程项目 | JSP + Servlet + MySQL | 结项 |
 | [ParkingWeb](https://github.com/CommitByRyan/ParkingWeb) | 课程项目 | 材料归档（PPT / 报告） | 归档 |
@@ -295,7 +296,33 @@
 
 ---
 
-## 八、课程项目
+## 八、内容生产
+
+这组把选题、研究、制作、配音和发布拆成可重复的流水线。**不是「自动生成视频」**：事实核验、判断和终审留给人，重复劳动交给程序。
+
+### object-profile-studio · 万物剖面工作台
+
+> 「万物剖面」的可复刻内容生产模板：用画面解释物件背后的系统与代价，默认草稿，不自动替人做价值判断。
+
+| | |
+| --- | --- |
+| 技术栈 | Remotion 4.0.550、React 19、TypeScript、Node.js MCP、Python 3.11+、edge-tts |
+| 规模 | 59 个文件；G0–G7 八道门、V03 52s 视觉基准、唯一配音链、头条/抖音双 MCP |
+| 状态 | 模板 v1 · 可复用 |
+
+**核心设计**
+
+- **内容门禁**：没有「系统 + 代价」不立项；没有 3 个一手来源 + 1 次采访不进入分镜。
+- **视觉基准**：V03 竖屏样片固定 1080×1920 / 30fps 的构图、层级和运动下限；横版主片与竖屏切片必须独立制作。
+- **唯一配音**：固定 `edge-tts` / `zh-CN-YunjianNeural` / `-2Hz` / 1.06–1.42 语速，房间底噪与 -18 LUFS 响度写入脚本。
+- **发布安全**：头条/抖音 MCP 默认只存草稿；真实发布要求环境开关、确认参数和 G6 签收同时成立。
+- **明确排除**：旧成片、个人录音、登录态、候选声线和 API Key 不入库。
+
+📄 [仓库](https://github.com/CommitByRyan/object-profile-studio)｜[发布链路](https://github.com/CommitByRyan/object-profile-studio/blob/main/docs/toutiao-publish.md)
+
+---
+
+## 九、课程项目
 
 这组是我在校课程作业。**如实标注：它们是小组项目，不是个人作品。**
 
