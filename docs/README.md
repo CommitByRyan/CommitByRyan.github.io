@@ -10,7 +10,7 @@
 </div>
 <div class="lp-stats">
 <div><b>12</b><span>技术笔记</span></div>
-<div><b>16</b><span>项目仓库</span></div>
+<div><b>15</b><span>项目仓库</span></div>
 <div><b>95.3<i>%</i></b><span>上下文压缩</span></div>
 <div><b>41</b><span>端到端断言</span></div>
 </div>
@@ -125,7 +125,7 @@
 <div class="lp-head">
 <div class="no">03</div>
 <h2>项目</h2>
-<p>十六个项目仓库，按用途分九组。课程项目如实标注小组规模，不写成个人作品。</p>
+<p>十五个项目仓库，按用途分八组。课程项目如实标注小组规模，不写成个人作品。</p>
 </div>
 <div class="lp-cards">
 <a class="lp-card" href="#/projects.md">
@@ -171,13 +171,7 @@
 <div class="meta">1 个仓库 · 双端构建 · 在线演示</div>
 </a>
 <a class="lp-card" href="#/projects.md">
-<div class="kicker">08 / Content production</div>
-<h3>内容生产</h3>
-<p>「万物剖面」从选题、研究到 Remotion 渲染、配音和发布门禁的可复刻工作区。</p>
-<div class="meta">1 个仓库 · 可复刻模板</div>
-</a>
-<a class="lp-card" href="#/projects.md">
-<div class="kicker">09 / Coursework</div>
+<div class="kicker">08 / Coursework</div>
 <h3>课程项目</h3>
 <p>Spring Boot 点餐系统、JSP 停车场管理系统、材料归档。小组作业，分工已留痕。</p>
 <div class="meta">3 个仓库</div>
