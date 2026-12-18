@@ -20,6 +20,7 @@
 | [EchoLingo](https://github.com/CommitByRyan/EchoLingo) | 语言与效率 | Python 3.12 · faster-whisper · NLLB-200 · Tkinter | v0.1 可用 |
 | [dsa-visual-lab](https://github.com/CommitByRyan/dsa-visual-lab) | 可视化学习 | Taro 4.2 · React 18 · TypeScript · GitHub Pages | 可用 · 三语言代码实验室 · 在线演示 |
 | [dual-system-info-manager](https://github.com/CommitByRyan/dual-system-info-manager) | 信息系统 | React 19 · Vite 7 · TanStack Router · Supabase · Tailwind CSS v4 | 免费直发 · 独立注册 · 馆藏档案终端视觉 · 在线演示 |
+| [vibe-motion-template](https://github.com/CommitByRyan/vibe-motion-template) | 内容生产 | Remotion 4 · React 19 · TypeScript · Node MCP | 模板 v0.1 · 可复用 |
 | [online-cinema-ticket](https://github.com/CommitByRyan/online-cinema-ticket) | 课程项目 | Spring Boot + MyBatis + Thymeleaf | 结项 |
 | [parking-lot-management-system](https://github.com/CommitByRyan/parking-lot-management-system) | 课程项目 | JSP + Servlet + MySQL | 结项 |
 | [ParkingWeb](https://github.com/CommitByRyan/ParkingWeb) | 课程项目 | 材料归档（PPT / 报告） | 归档 |
@@ -295,7 +296,34 @@
 
 ---
 
-## 八、课程项目
+## 八、内容生产
+
+这组把内容生产里的重复劳动沉淀成可复用的技术模板，不绑定具体账号或题材。
+
+### vibe-motion-template
+
+> 题材无关的 Remotion 动效模板：横竖版独立构图、抽帧验收与默认草稿优先发布。
+
+| | |
+| --- | --- |
+| 技术栈 | Remotion 4 · React 19 · TypeScript · Node MCP · Playwright |
+| 规模 | 66 个文件；两套 18 秒横竖版 composition；G0–G7 模板与头条/抖音适配器 |
+| 状态 | v0.1 模板 · 可复用 |
+
+**做了什么**
+
+- **双画幅 starter**：横版与竖版分别构图，共享组件但不可裁切或拉伸替代；
+- **通用门禁**：Brief、Claims、Script、Storyboard、Rights、Frame QA、Sign-off、Publish；
+- **验收与发布**：抽帧检查、参数化视频质检、SHA-256、人工签收、默认草稿与显式双门禁；
+- **许可边界**：自有代码与文档采用 MIT；Remotion、字体及依赖适用各自上游许可。
+
+适配器只保留头条与抖音，不包含账号管理或内容源同步。
+
+📄 [仓库](https://github.com/CommitByRyan/vibe-motion-template)
+
+---
+
+## 九、课程项目
 
 这组是我在校课程作业。**如实标注：它们是小组项目，不是个人作品。**
 
